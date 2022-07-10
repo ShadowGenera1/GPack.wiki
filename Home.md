@@ -1,0 +1,1 @@
+Modpack for Minecraft that attempts to change and improve on how the game it is played. Trying to fix bugs, redo world generation, add more content, and add more variation to each playthrough.
